@@ -1,0 +1,10 @@
+SELECT 
+    type,
+    COUNT(*) AS item_count,
+    AVG("size (kb)") AS avg_size_kb,
+    MIN("size (kb)") AS min_size_kb,
+    MAX("size (kb)") AS max_size_kb,
+    SUM("size (kb)") AS total_size_kb
+FROM storage_report_data
+GROUP BY type
+ORDER BY total_size_kb DESC

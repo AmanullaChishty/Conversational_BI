@@ -1,0 +1,16 @@
+sqlalchemy==1.4.47
+snowflake-sqlalchemy
+langchain
+sqlalchemy-aurora-data-api
+PyAthena[SQLAlchemy]==2.25.2
+anthropic
+redshift-connector==2.0.910
+sqlalchemy-redshift==0.8.14
+langchain-community
+langchainhub 
+langgraph
+langchain-aws
+plotly==5.14.1
+json_log_formatter
+streamlit
+
